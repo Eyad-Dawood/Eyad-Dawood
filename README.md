@@ -14,6 +14,14 @@
 - **Full Observability Stack:** Containerized via Docker Compose with a 4-pillar observability setup (OpenTelemetry, Serilog, Jaeger, Prometheus, and Grafana).
 - **Robust Engineering:** Implemented a custom **Result Pattern** to handle domain errors without exceptions, multi-tier caching (HybridCache) with tag-based invalidation, and granular Policy-Based Authorization.
 
+#### [🚗 MechanicShop (Backend)](https://github.com/Eyad-Dawood/MechanicShop-Full-Stack)
+> **A comprehensive .NET 9 backend for auto repair shop operations, handling everything from vehicle management and complex scheduling to invoicing and PDF generation.**
+
+- **Domain-Driven Design & CQRS:** Engineered with Clean Architecture, MediatR, and DDD, featuring robust state machines for work-order lifecycles and exception-less flow using the Result Pattern.
+- **Complex Scheduling Engine:** Implemented advanced validation logic for work-order scheduling to prevent overlapping labor, spots, and vehicles while strictly enforcing shop operating hours.
+- **Security & Access Control:** Features secure JWT authentication with stateful refresh token rotation and granular Policy-Based Authorization for Manager and Labor roles.
+- **Advanced Capabilities:** Integrated multi-tier caching (HybridCache) with tag-based invalidation, background jobs for automated overdue booking cleanup, and dynamic PDF invoice generation.
+
 ---
 
 ### 🚀 Languages & Technologies
