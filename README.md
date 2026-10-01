@@ -1,6 +1,18 @@
 # Eyad Dawood
 
-.NET Backend Developer focused on building REST APIs and Windows desktop applications using C# and SQL Server.
+.NET Backend Developer focused on building REST APIs using C# and SQL Server.
+
+---
+
+### 🌟 Featured Project
+
+#### [📚 BookOrbit (Backend)](https://github.com/Qurtuba-Team/BookOrbit-backend)
+> **A production-grade university book-sharing platform powered by a points-based economy to manage the complete lending and borrowing lifecycle.**
+
+- **Leadership & Collaboration:** Led a 2-person backend team during a competition, ensuring a seamless and complete integration with the front-end developer.
+- **Enterprise Architecture:** Built on **Clean Architecture**, **Domain-Driven Design (DDD)**, and **CQRS** (via MediatR) for strict dependency inversion and clean separation of concerns.
+- **Full Observability Stack:** Containerized via Docker Compose with a 4-pillar observability setup (OpenTelemetry, Serilog, Jaeger, Prometheus, and Grafana).
+- **Robust Engineering:** Implemented a custom **Result Pattern** to handle domain errors without exceptions, multi-tier caching (HybridCache) with tag-based invalidation, and granular Policy-Based Authorization.
 
 ---
 
