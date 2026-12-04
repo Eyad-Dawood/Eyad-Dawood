@@ -1,6 +1,6 @@
 # Eyad Dawood
 
-.NET Backend Developer focused on building REST APIs using C# and SQL Server.
+Backend Developer focused on building REST APIs.
 
 ---
 
